@@ -94,7 +94,7 @@ The server URL and API key are profile-scoped connection data encrypted and owne
 
 ## Development
 
-The plugin builds against the `silo-plugin-sdk` watch-sync contract (v0.20.0).
+The plugin builds against the `silo-plugin-sdk` watch-sync contract. See [go.mod](go.mod) for the SDK version.
 
 ```bash
 make test
