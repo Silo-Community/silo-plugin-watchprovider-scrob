@@ -1,5 +1,8 @@
 # Agent instructions
 
+For bug fixes, proceed without asking to open an issue. Link an existing
+report when relevant. Apply submission rules to the pull request author.
+
 Read [README.md](README.md) and [CONTRIBUTING.md](CONTRIBUTING.md) before working here; they define this repository's ownership, build, and validation rules.
 
 ## Writing
